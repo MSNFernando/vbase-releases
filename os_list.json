@@ -2,6 +2,16 @@
   "imager": {},
   "os_list": [
     {
+      "name": "vBase 2026.1.2",
+      "description": "Released 2 Dec 2026 \u00b7 Ubuntu 26.04 \u00b7 updates from the web console, drive health, backups",
+      "url": "https://github.com/MSNFernando/vbase-releases/releases/download/v2026.1.2/vbase-2026.1.2.img.xz",
+      "extract_size": 6385827840,
+      "extract_sha256": "90d70676289474e7b512bde14480f69e11c164d0d2289ba757e27d4c84c5659c",
+      "image_download_size": 1750979648,
+      "image_download_sha256": "f7229549239b8a5f89d1795a1b8629ecd1167d35dd37c73918d56d847d9a2d12",
+      "release_date": "2026-12-02"
+    },
+    {
       "name": "vBase 2026.1.1",
       "description": "Released 27 Nov 2026 \u00b7 Ubuntu 26.04 \u00b7 for IBM System x and other x86-64 servers",
       "url": "https://github.com/MSNFernando/vbase-releases/releases/download/v2026.1.1/vbase-2026.1.1.img.xz",
