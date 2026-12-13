@@ -14,7 +14,8 @@
       "extract_sha256": "90d70676289474e7b512bde14480f69e11c164d0d2289ba757e27d4c84c5659c",
       "image_download_size": 1750979648,
       "image_download_sha256": "f7229549239b8a5f89d1795a1b8629ecd1167d35dd37c73918d56d847d9a2d12",
-      "release_date": "2026-12-02"
+      "release_date": "2026-12-02",
+      "product": "vbase"
     },
     {
       "name": "thinOS 0.2.2 (preview)",
@@ -25,7 +26,8 @@
       "image_download_size": 333687596,
       "image_download_sha256": "bed1683eb6161cb1a39674eebf63a5ffb007e4a5cdd6527b4b0c47870219f8ba",
       "release_date": "2026-12-14",
-      "min_drive_size": 3500000000
+      "min_drive_size": 3500000000,
+      "product": "thinos"
     },
     {
       "name": "vBase 2026.1.1",
@@ -35,7 +37,8 @@
       "extract_sha256": "9bd56c4f5d99b091a68fea26fd5375b5e78ab6d1ad25dc95c88da91e5fb71956",
       "image_download_size": 1750775932,
       "image_download_sha256": "71446ce0cd80602bc75eb30ddc11f436bbeb0bdfc97741a724197bdb3eb736e9",
-      "release_date": "2026-11-27"
+      "release_date": "2026-11-27",
+      "product": "vbase"
     },
     {
       "name": "vBase 2026.1.0",
@@ -45,7 +48,8 @@
       "extract_sha256": "7c7a6aab521ec413b2ee0f2b670f2bcfdb883aab6f0923a47d69d620d648191e",
       "image_download_size": 1739588800,
       "image_download_sha256": "73026c17ec85e9576b4b1f7a738de09fea36c7f97ffd565db13f8b5cc9a218f4",
-      "release_date": "2026-11-27"
+      "release_date": "2026-11-27",
+      "product": "vbase"
     },
     {
       "name": "vBase 0.1",
@@ -55,7 +59,8 @@
       "extract_sha256": "15f04f3ac5349a90b90417ea26ee003a867da7932c96401e474c3852ab4deee6",
       "image_download_size": 1722297888,
       "image_download_sha256": "d00196a6357c3520c479ada51c6561495db73ce98027322dc9e04993e4c48df5",
-      "release_date": "2026-11-26"
+      "release_date": "2026-11-26",
+      "product": "vbase"
     }
   ]
 }
