@@ -1,5 +1,8 @@
 {
-  "imager": {},
+  "imager": {
+    "latest_version": "1.0.3",
+    "url": "https://github.com/MSNFernando/vbase-imager/releases/latest"
+  },
   "os_list": [
     {
       "name": "vBase 2026.1.2",
