@@ -12,6 +12,17 @@
       "release_date": "2026-12-02"
     },
     {
+      "name": "thinOS 0.2.0 (preview)",
+      "description": "Released 13 Dec 2026 \u00b7 thin-client OS, runs from the stick \u00b7 UEFI PCs, Secure Boot off \u00b7 4 GB stick or more",
+      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.0/thinos-0.2.0.img.xz",
+      "extract_size": 2485125120,
+      "extract_sha256": "7474384e21da91dc837b84ef3d5c313d9d727bac220d70fadc3d465250375e08",
+      "image_download_size": 325738244,
+      "image_download_sha256": "12f2722966c4f34337be66d43c0e5ab278c0f1243f91920dbab1a4d960822d05",
+      "release_date": "2026-12-13",
+      "min_drive_size": 3500000000
+    },
+    {
       "name": "vBase 2026.1.1",
       "description": "Released 27 Nov 2026 \u00b7 Ubuntu 26.04 \u00b7 for IBM System x and other x86-64 servers",
       "url": "https://github.com/MSNFernando/vbase-releases/releases/download/v2026.1.1/vbase-2026.1.1.img.xz",
