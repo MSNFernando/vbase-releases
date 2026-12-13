@@ -30,13 +30,13 @@
       "product": "thinos"
     },
     {
-      "name": "thinOS 0.2.5 dev",
-      "description": "Dev build \u00b7 Wi-Fi, web browser, updates itself to newer dev builds \u00b7 for testing \u00b7 UEFI PCs, Secure Boot off, 2 GB memory or more \u00b7 4 GB stick or more",
-      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.5-dev.1/thinos-0.2.5-dev.1.img.xz",
+      "name": "thinOS 0.2.6 dev",
+      "description": "Dev build \u00b7 power management, Wi-Fi, web browser, updates itself \u00b7 for testing \u00b7 UEFI PCs, Secure Boot off, 2 GB memory or more \u00b7 4 GB stick or more",
+      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.6-dev.1/thinos-0.2.6-dev.1.img.xz",
       "extract_size": 2485125120,
-      "extract_sha256": "71d4ee70c344731415c0c4f84c9bb0fe5840355cdf1440e79691c738e5c3783c",
-      "image_download_size": 630961108,
-      "image_download_sha256": "e0e0a3df39ea39a7400a811ee2f7e1da2c6e5aca4514fc17d1fa3b65922f3f64",
+      "extract_sha256": "e0442aa172a6c6d612a856931f23c88a3f5db511e92497c5488015ae64f4b3f9",
+      "image_download_size": 630992868,
+      "image_download_sha256": "cbf820747090d12474614436403f128e4626fe2a4b5930b31da4bce8176d5eaf",
       "release_date": "2026-12-14",
       "min_drive_size": 3500000000,
       "product": "thinos"
