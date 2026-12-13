@@ -1,7 +1,9 @@
 {
   "imager": {
     "latest_version": "1.0.3",
-    "url": "https://github.com/MSNFernando/vbase-imager/releases/latest"
+    "url": "https://github.com/MSNFernando/vbase-imager/releases/latest",
+    "refresh_interval_minutes": 60,
+    "refresh_jitter_minutes": 10
   },
   "os_list": [
     {
