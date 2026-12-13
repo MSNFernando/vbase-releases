@@ -1,0 +1,9 @@
+{
+  "channel": "dev",
+  "version": "0.2.3-dev.1",
+  "released": "2026-12-13",
+  "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.3-dev.1/thinos-0.2.3-dev.1-slot.sqfs",
+  "size": 373706752,
+  "sha256": "b2180975b7bc883fb20e569f2e1a1af264d13bb02ac771a303f7fffa2dab8a54",
+  "notes": "https://github.com/MSNFernando/thinos/releases/tag/v0.2.3-dev.1"
+}
