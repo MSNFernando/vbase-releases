@@ -43,12 +43,12 @@
     },
     {
       "name": "thinOS top bar test",
-      "description": "Experiment · 0.2.11 dev with a top bar (sound, VPN, network, power, time) and a smaller dock · for testing · UEFI PCs, Secure Boot off, 2 GB memory or more · 4 GB stick or more",
-      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.11-topbar.1/thinos-0.2.11-topbar.1.img.xz",
+      "description": "Experiment · 0.2.12 dev with a top bar (sound, VPN, network, power, time) and a smaller dock · for testing · UEFI PCs, Secure Boot off, 2 GB memory or more · 4 GB stick or more",
+      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.12-topbar.1/thinos-0.2.12-topbar.1.img.xz",
       "extract_size": 2485125120,
-      "extract_sha256": "59c6f4f4020c8830869b1742ec599bea76d8dbc433221ff814053c78b265aac9",
-      "image_download_size": 659527236,
-      "image_download_sha256": "94df1f2bb86a0e0a239b5de6ad58b456bd7d889a46ebb444f8b081644db6eea2",
+      "extract_sha256": "c0147df95577ab6b7d95758ec8a110164d0104b6a9da89cc3a670c4795acfdd2",
+      "image_download_size": 659522412,
+      "image_download_sha256": "0b8f5576694d98b7cebb8944c861313e6e05e2d2bbcab2987156d0c3c2e391ee",
       "release_date": "2026-12-14",
       "min_drive_size": 3500000000,
       "product": "thinos"
