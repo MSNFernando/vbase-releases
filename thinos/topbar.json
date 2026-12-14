@@ -1,9 +1,9 @@
 {
   "channel": "topbar",
-  "version": "0.2.8-topbar.1",
+  "version": "0.2.9-topbar.1",
   "released": "2026-12-14",
-  "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.8-topbar.1/thinos-0.2.8-topbar.1-slot.sqfs",
+  "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.9-topbar.1/thinos-0.2.9-topbar.1-slot.sqfs",
   "size": 708521984,
-  "sha256": "22910e5dbc711fb5440ba13d67e71035d88672908a3cb749bad20c0fa2f848cc",
-  "notes": "https://github.com/MSNFernando/thinos/releases/tag/v0.2.8-topbar.1"
+  "sha256": "7d9f0aebda3aca2207711434635e8ec93d1ef164a103150c271f36541eb0490d",
+  "notes": "https://github.com/MSNFernando/thinos/releases/tag/v0.2.9-topbar.1"
 }
