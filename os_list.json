@@ -30,13 +30,13 @@
       "product": "thinos"
     },
     {
-      "name": "thinOS 0.2.9 dev",
-      "description": "Dev build · window management, remote desktops (RDP and SPICE), movable dock, automatic time, Wi-Fi, web browser, updates itself · for testing · UEFI PCs, Secure Boot off, 2 GB memory or more · 4 GB stick or more",
-      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.9-dev.1/thinos-0.2.9-dev.1.img.xz",
+      "name": "thinOS 0.2.10 dev",
+      "description": "Dev build · scrolling and touchpad, sound, window management, remote desktops (RDP and SPICE), automatic time, Wi-Fi, web browser, updates itself · for testing · UEFI PCs, Secure Boot off, 2 GB memory or more · 4 GB stick or more",
+      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.10-dev.1/thinos-0.2.10-dev.1.img.xz",
       "extract_size": 2485125120,
-      "extract_sha256": "b1e4d56d4bf69f0cde131fa9ac54babfee37eb411da9228960bfb25b722aafc5",
-      "image_download_size": 641882512,
-      "image_download_sha256": "b924a74fc79d080c22ffd1f36f6b3c994c65a1c7927e876182bb82c0e1d06966",
+      "extract_sha256": "c13d67326b43cecdfd666f12e473f01fc5b893f3d2b2479b0804753a0ed1c196",
+      "image_download_size": 641902068,
+      "image_download_sha256": "aba24b2db5f20603704f84038aeed37409a330652540f410f9a983d84e9f3f5c",
       "release_date": "2026-12-14",
       "min_drive_size": 3500000000,
       "product": "thinos"

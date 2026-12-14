@@ -1,9 +1,9 @@
 {
   "channel": "dev",
-  "version": "0.2.9-dev.1",
+  "version": "0.2.10-dev.1",
   "released": "2026-12-14",
-  "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.9-dev.1/thinos-0.2.9-dev.1-slot.sqfs",
-  "size": 708521984,
-  "sha256": "d7104c498c48568f52c57b2b746e399477c0596f37b25816003ea78d79595a72",
-  "notes": "https://github.com/MSNFernando/thinos/releases/tag/v0.2.9-dev.1"
+  "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.10-dev.1/thinos-0.2.10-dev.1-slot.sqfs",
+  "size": 708538368,
+  "sha256": "b8d4378fa78271bba9eeabc94ea3eaf38a8117977c609726dbfb018d61bb62fe",
+  "notes": "https://github.com/MSNFernando/thinos/releases/tag/v0.2.10-dev.1"
 }
