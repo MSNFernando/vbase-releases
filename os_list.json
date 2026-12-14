@@ -42,18 +42,6 @@
       "product": "thinos"
     },
     {
-      "name": "thinOS top bar test",
-      "description": "Last top bar test build (0.2.13): starts with the top bar layout; the layout is a setting in 0.2.13 dev, so use that for new sticks · UEFI PCs, Secure Boot off, 2 GB memory or more · 4 GB stick or more",
-      "url": "https://github.com/MSNFernando/thinos/releases/download/v0.2.13-topbar.1/thinos-0.2.13-topbar.1.img.xz",
-      "extract_size": 2485125120,
-      "extract_sha256": "e65b83d0fe9cb3b65570eb57933438b1001c0deb4e9e436c7be7c079405ed26d",
-      "image_download_size": 659530384,
-      "image_download_sha256": "980370d0723b9320b081f2bd385e6a7a68ff42f05e1a961816ded978c802e409",
-      "release_date": "2026-12-14",
-      "min_drive_size": 3500000000,
-      "product": "thinos"
-    },
-    {
       "name": "vBase 2026.1.1",
       "description": "Released 27 Nov 2026 · Ubuntu 26.04 · for IBM System x and other x86-64 servers",
       "url": "https://github.com/MSNFernando/vbase-releases/releases/download/v2026.1.1/vbase-2026.1.1.img.xz",
